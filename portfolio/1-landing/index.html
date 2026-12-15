@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Веломайстерня «Спиця» — ремонт і сезонне ТО у Києві</title>
+<meta name="description" content="Навчальний проєкт: посадкова сторінка веломайстерні. Ціни, запис на ремонт, контакти.">
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="demo-bar">Навчальний проєкт для портфоліо: майстерня вигадана, форма нікуди не відправляє дані.</div>
+
+<header class="top">
+  <a class="logo" href="#">Спиця</a>
+  <nav>
+    <a href="#posluhy">Послуги</a>
+    <a href="#tsiny">Ціни</a>
+    <a href="#zapys">Запис</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="hero-text">
+    <p class="kicker">Веломайстерня на Подолі</p>
+    <h1>Велосипед готовий за 24 години — або ТО безкоштовно</h1>
+    <p class="lead">Сезонне обслуговування, ремонт гальм і перемикачів, збирання нових велосипедів. Ціну називаємо до початку роботи.</p>
+    <div class="hero-cta">
+      <a class="btn" href="#zapys">Записатися на ремонт</a>
+      <a class="btn ghost" href="tel:+380000000000">Зателефонувати</a>
+    </div>
+    <ul class="facts">
+      <li><b>24 год</b><span>звичайний строк</span></li>
+      <li><b>3 міс</b><span>гарантія на роботу</span></li>
+      <li><b>пн–сб</b><span>10:00–19:00</span></li>
+    </ul>
+  </div>
+  <div class="hero-art" aria-hidden="true">
+    <svg viewBox="0 0 320 200">
+      <circle cx="75" cy="135" r="52" class="wheel"/>
+      <circle cx="245" cy="135" r="52" class="wheel"/>
+      <g class="spokes">
+        <line x1="75" y1="83" x2="75" y2="187"/><line x1="23" y1="135" x2="127" y2="135"/>
+        <line x1="38" y1="98" x2="112" y2="172"/><line x1="38" y1="172" x2="112" y2="98"/>
+        <line x1="245" y1="83" x2="245" y2="187"/><line x1="193" y1="135" x2="297" y2="135"/>
+        <line x1="208" y1="98" x2="282" y2="172"/><line x1="208" y1="172" x2="282" y2="98"/>
+      </g>
+      <polyline points="75,135 140,135 200,70 120,70 75,135" class="frame"/>
+      <polyline points="140,135 115,60" class="frame"/>
+      <polyline points="200,70 245,135" class="frame"/>
+      <polyline points="200,70 195,45 215,40" class="frame"/>
+      <line x1="100" y1="58" x2="132" y2="58" class="frame"/>
+    </svg>
+  </div>
+</section>
+
+<section id="posluhy" class="block">
+  <h2>Що робимо</h2>
+  <div class="cards">
+    <article class="card"><h3>Сезонне ТО</h3><p>Чистка й змащення ланцюга, налаштування гальм і перемикачів, перевірка коліс і підшипників.</p></article>
+    <article class="card"><h3>Гальма</h3><p>Заміна колодок і тросів, прокачка гідравліки, вирівнювання роторів.</p></article>
+    <article class="card"><h3>Колеса</h3><p>Заміна камер і покришок, рихтування обода, заміна спиць.</p></article>
+    <article class="card"><h3>Збирання</h3><p>Збираємо велосипед з коробки й налаштовуємо під ваш зріст.</p></article>
+  </div>
+</section>
+
+<section id="tsiny" class="block alt">
+  <h2>Ціни</h2>
+  <p class="note">Орієнтовні: точну суму назвемо після огляду, до початку роботи.</p>
+  <table class="price">
+    <tbody>
+      <tr><td>Огляд і діагностика</td><td>безкоштовно</td></tr>
+      <tr><td>Сезонне ТО</td><td>від 650 грн</td></tr>
+      <tr><td>Налаштування гальм (одне колесо)</td><td>від 150 грн</td></tr>
+      <tr><td>Прокачка гідравліки</td><td>від 350 грн</td></tr>
+      <tr><td>Заміна камери</td><td>від 120 грн</td></tr>
+      <tr><td>Збирання з коробки</td><td>від 500 грн</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<section class="block">
+  <h2>Як це працює</h2>
+  <ol class="steps">
+    <li><b>Заявка</b> — залиште номер, передзвонимо за 15 хвилин у робочий час.</li>
+    <li><b>Огляд</b> — привозите велосипед, називаємо ціну й строк.</li>
+    <li><b>Ремонт</b> — пишемо, коли готово. Звичайний строк — 24 години.</li>
+    <li><b>Гарантія</b> — три місяці на виконану роботу.</li>
+  </ol>
+</section>
+
+<section id="zapys" class="block alt">
+  <h2>Записатися на ремонт</h2>
+  <form id="forma" novalidate>
+    <label>Ім'я<input name="imya" autocomplete="given-name" required></label>
+    <label>Телефон<input name="tel" type="tel" inputmode="tel" placeholder="+380 __ ___ __ __" required></label>
+    <label>Що трапилося<select name="shcho">
+      <option>Сезонне ТО</option><option>Гальма</option><option>Колеса</option><option>Збирання</option><option>Інше</option>
+    </select></label>
+    <label>Коментар<textarea name="koment" rows="3" placeholder="Модель велосипеда, що турбує"></textarea></label>
+    <button class="btn" type="submit">Надіслати заявку</button>
+    <p class="err" id="err" role="alert"></p>
+  </form>
+  <div class="ok" id="ok" hidden>
+    <h3>Дякуємо, <span id="ok-imya"></span>!</h3>
+    <p id="ok-tekst"></p>
+    <p class="note">Це навчальний приклад: заявку ніхто не отримає.</p>
+  </div>
+</section>
+
+<footer class="bottom">
+  <p>Веломайстерня «Спиця» · вигадана, вул. Прикладна, 1, Київ · пн–сб 10:00–19:00</p>
+  <p>Навчальний проєкт для портфоліо фрілансера.</p>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>

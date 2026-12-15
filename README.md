@@ -72,8 +72,16 @@ flowchart LR
 - [Запис про приймання](pryklady/pryimannya.md)
 - [Рядок дошки задач](pryklady/doshka.md)
 
+## Навчальні роботи для фрилансу
+
+Дві навчальні роботи, зроблені тією ж командою агентів, — [portfolio/](portfolio/):
+- [посадкова сторінка веломайстерні](https://antin54-cyber.github.io/ilion-ai-team/portfolio/1-landing/) — адаптивна, форма запису з перевіркою номера;
+- [збір 1 000 записів у таблицю](https://antin54-cyber.github.io/ilion-ai-team/portfolio/2-zbir/rezultat/zvit.html) — з сайту-пісочниці для навчання збору даних, CSV, JSON і звіт.
+
 ---
 
 ### In English
 
 ILION is a 3D browser game in Telegram, built by a team of AI agents (Claude Code, Codex, Gemini) under rules kept in git: one agent leads and merges, others work in their own branches, an independent tester agent reviews every submission, and an acceptance script records each decision. This repository shows the process, not the game code. Game: https://t.me/BTILION_bot
+
+Two training projects for freelance work, made by the same agent team: a responsive landing page and a 1,000-record data collection into CSV — see [portfolio/](portfolio/).
